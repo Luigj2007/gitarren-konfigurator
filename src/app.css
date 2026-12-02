@@ -1,0 +1,35 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #222; background: #fff; }
+h1 { margin: 0; padding: 12px 20px; font-size: 20px; border-bottom: 1px solid #ccc; }
+
+.konfigurator { display: flex; height: calc(100vh - 50px); }
+.stage { position: relative; flex: 1; min-width: 0; }
+.stage > div:first-child { position: absolute; inset: 0; }
+
+.views { position: absolute; top: 10px; left: 10px; display: flex; gap: 4px; flex-wrap: wrap; }
+.zoom { position: absolute; top: 10px; right: 10px; display: flex; flex-direction: column; gap: 4px; }
+.views button, .zoom button { padding: 6px 10px; border: 1px solid #999; background: #fff; cursor: pointer; }
+.views button.active { background: #222; color: #fff; border-color: #222; }
+.zoom button { width: 34px; height: 34px; font-size: 18px; padding: 0; }
+
+.loading { position: absolute; inset: 0; background: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; }
+.bar { width: 240px; height: 8px; background: #ddd; }
+.bar div { height: 100%; background: #222; }
+
+.panel { width: 300px; padding: 16px; overflow-y: auto; border-left: 1px solid #ccc; background: #f6f6f6; }
+.panel h2 { margin: 0 0 8px; font-size: 18px; }
+.panel h3 { margin: 16px 0 6px; font-size: 14px; }
+.panel label { display: block; font-size: 14px; margin-bottom: 8px; }
+.panel input[type='range'] { display: block; width: 100%; }
+.check { display: flex !important; align-items: center; gap: 6px; }
+.choices { display: flex; flex-wrap: wrap; gap: 6px; }
+.choices button { display: flex; align-items: center; gap: 6px; padding: 5px 9px; border: 1px solid #aaa; background: #fff; cursor: pointer; font-size: 13px; }
+.choices button.selected { border: 2px solid #222; padding: 4px 8px; }
+.dot { width: 12px; height: 12px; border-radius: 50%; border: 1px solid #888; }
+.reset { margin-top: 14px; padding: 7px 12px; border: 1px solid #999; background: #fff; cursor: pointer; }
+
+@media (max-width: 800px) {
+  .konfigurator { flex-direction: column; height: auto; }
+  .stage { height: 60vh; flex: none; }
+  .panel { width: 100%; border-left: 0; border-top: 1px solid #ccc; }
+}

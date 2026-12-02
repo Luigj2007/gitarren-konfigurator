@@ -1,0 +1,22 @@
+{
+  "name": "gitarren-konfigurator",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "prepare-model": "python3 tools/prepare_glb.py model-src/Untitled.glb public/models/guitar.glb"
+  },
+  "dependencies": {
+    "@threlte/core": "^8.0.1",
+    "@threlte/extras": "^9.0.1",
+    "three": "^0.172.0"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^5.0.0",
+    "svelte": "^5.0.0",
+    "vite": "^6.0.0"
+  }
+}
